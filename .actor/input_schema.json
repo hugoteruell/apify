@@ -1,0 +1,14 @@
+{
+  "title": "RepScore Agent input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "name":         { "type": "string", "title": "Company name", "description": "Public name of the company.", "example": "Postman" },
+    "domain":       { "type": "string", "title": "Domain", "description": "Primary domain without scheme.", "example": "postman.com" },
+    "sector":       { "type": "string", "title": "Sector", "enum": ["b2b_saas","ecommerce","professional_services","apify_marketplace","default"], "default": "default" },
+    "location":     { "type": "string", "title": "Location", "example": "San Francisco, CA" },
+    "glassdoorUrl": { "type": "string", "title": "Glassdoor company URL (optional)", "editor": "textfield" },
+    "competitors":  { "type": "array",  "title": "Competitors", "items": { "type": "string" }, "default": [], "example": ["Insomnia","Hoppscotch"] }
+  },
+  "required": ["name", "domain"]
+}

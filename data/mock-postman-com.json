@@ -1,0 +1,417 @@
+{
+  "input": {
+    "name": "Postman",
+    "domain": "postman.com",
+    "sector": "b2b_saas",
+    "location": "San Francisco, CA",
+    "competitors": ["Insomnia", "Hoppscotch", "Bruno"]
+  },
+  "generatedAt": "2026-05-06T18:30:00.000Z",
+  "slug": "postman-com",
+  "score": {
+    "total": 74,
+    "label": "Strong — Top 25%",
+    "dimensions": {
+      "entity":           { "score": 88, "weight": 0.12, "breakdown": ["+35 Organization schema present", "+20 BBB profile resolved", "+15 Meta description set", "+15 OG image set", "+3 partial accreditation"] },
+      "content":          { "score": 70, "weight": 0.25, "breakdown": ["+20 FAQ pages", "+10 FAQ schema", "+20 Comparison pages", "+10 Glossary/learn hub", "+10 About page", "0 No llms.txt"] },
+      "authority":        { "score": 82, "weight": 0.18, "breakdown": ["5 tier-1 mentions × 12", "8 tier-2 mentions × 4", "12 tier-3 mentions × 1"] },
+      "socialReputation": { "score": 71, "weight": 0.20, "breakdown": ["BBB A+ (95)", "Glassdoor 4.1/5 (recommend 78%, response 31%)", "G2 4.6/5", "Capterra 4.5/5", "Trustpilot 3.2/5 (recent negatives elevated)", "Aggregate sentiment +0.31"] },
+      "technicalSignals": { "score": 65, "weight": 0.10, "breakdown": ["+50 AI bots not blocked", "+15 Product schema", "Only 2 schema types detected", "0 No llms.txt"] },
+      "llmPresence":      { "score": 72, "weight": 0.15, "breakdown": ["Appeared in 18/25 prompts (72%)", "Avg position 2.3 when listed"] }
+    }
+  },
+  "history": [
+    { "month": "Jan", "score": 64 },
+    { "month": "Feb", "score": 67 },
+    { "month": "Mar", "score": 69 },
+    { "month": "Apr", "score": 70 },
+    { "month": "May", "score": 73 },
+    { "month": "Jun", "score": 74 }
+  ],
+  "competitorScores": [
+    {
+      "name": "Postman",
+      "total": 74,
+      "dimensions": { "entity": 88, "content": 70, "authority": 82, "socialReputation": 71, "technicalSignals": 65, "llmPresence": 72 }
+    },
+    {
+      "name": "Insomnia",
+      "total": 87,
+      "dimensions": { "entity": 80, "content": 92, "authority": 78, "socialReputation": 84, "technicalSignals": 90, "llmPresence": 88 }
+    },
+    {
+      "name": "Hoppscotch",
+      "total": 61,
+      "dimensions": { "entity": 55, "content": 72, "authority": 50, "socialReputation": 58, "technicalSignals": 78, "llmPresence": 58 }
+    },
+    {
+      "name": "Bruno",
+      "total": 45,
+      "dimensions": { "entity": 38, "content": 55, "authority": 32, "socialReputation": 40, "technicalSignals": 70, "llmPresence": 50 }
+    }
+  ],
+  "raw": {
+    "glassdoor": {
+      "summary": {
+        "totalReviews": 412, "avgRating": 4.1, "recommendRate": 0.78,
+        "ceoApprovalRate": 0.74, "responseRate": 0.31,
+        "last90DaysCount": 38, "negativeRecent": 9
+      },
+      "reviews": [
+        { "rating": 4, "title": "Great product, growing pains", "pros": "Strong engineering culture, smart peers, great mission", "cons": "Recent reorgs created uncertainty in product teams", "date": "2026-04-21", "role": "Senior Software Engineer", "recommends": true,  "ceoApproval": "approve", "employerResponse": false, "location": "San Francisco, CA" },
+        { "rating": 5, "title": "Best devtool company I have worked at", "pros": "Real ownership, world-class API expertise, customer love", "cons": "Career ladder for ICs could be clearer", "date": "2026-04-08", "role": "Staff Engineer", "recommends": true,  "ceoApproval": "approve", "employerResponse": true,  "location": "Remote" },
+        { "rating": 2, "title": "Sales org is rough", "pros": "Brand opens doors", "cons": "Quotas keep increasing, comp plan changed mid-year", "date": "2026-03-30", "role": "Account Executive", "recommends": false, "ceoApproval": "neutral", "employerResponse": false, "location": "New York, NY" }
+      ]
+    },
+    "bbb": {
+      "bbbRating": "A+", "bbbScore": 95, "accredited": false,
+      "yearsInBusiness": 11, "totalComplaints": 8, "closedComplaints": 7,
+      "customerReviewsAvg": 3.9, "reviews": [], "complaints": []
+    },
+    "multiPlatform": {
+      "totalReviews": 1820,
+      "byPlatform": { "g2": [], "capterra": [], "trustpilot": [], "reddit": [] },
+      "summary": {
+        "g2":         { "count": 980, "avgRating": 4.6, "recentNegative": 12, "responseRate": 0.62 },
+        "capterra":   { "count": 410, "avgRating": 4.5, "recentNegative": 6,  "responseRate": 0.40 },
+        "trustpilot": { "count": 230, "avgRating": 3.2, "recentNegative": 38, "responseRate": 0.18 },
+        "gartner":    { "count": 90,  "avgRating": 4.4, "recentNegative": 2,  "responseRate": 0.55 },
+        "reddit":     { "count": 110, "avgRating": null,"recentNegative": 22, "responseRate": 0.0  }
+      }
+    },
+    "mentions": {
+      "totalMentions": 25,
+      "byTier": { "tier1": 5, "tier2": 8, "tier3": 12 },
+      "byDomain": {
+        "techcrunch.com": 2, "forbes.com": 1, "wired.com": 1, "bloomberg.com": 1,
+        "g2.com": 3, "capterra.com": 2, "reddit.com": 3,
+        "blog.postman.com": 4, "dev.to": 3, "medium.com": 2
+      },
+      "mentions": [
+        { "title": "Postman raises Series D, valued at $5.6B", "url": "https://techcrunch.com/postman-series-d", "domain": "techcrunch.com", "description": "API development platform Postman closed a $225M Series D...", "query": "\"Postman\" review", "tier": 1 },
+        { "title": "Postman vs Insomnia: Which API Tool Wins in 2026", "url": "https://g2.com/compare/postman-vs-insomnia", "domain": "g2.com", "description": "G2 community comparison...", "query": "\"Postman\" vs", "tier": 2 },
+        { "title": "Best API testing tools for backend teams", "url": "https://forbes.com/best-api-tools", "domain": "forbes.com", "description": "...Postman remains the dominant choice...", "query": "best companies like \"Postman\"", "tier": 1 }
+      ]
+    },
+    "website": {
+      "pagesCrawled": 14,
+      "schemaTypes": ["Organization", "WebSite"],
+      "hasOrganizationSchema": true,
+      "hasFAQSchema": true,
+      "hasProductSchema": true,
+      "meta": {
+        "title": "Postman — The Collaboration Platform for API Development",
+        "description": "Postman is an API platform for building and using APIs.",
+        "ogTitle": "Postman API Platform",
+        "ogImage": "https://postman.com/og.png"
+      },
+      "pages": { "hasAbout": true, "hasFAQ": true, "hasComparison": true, "useCaseCount": 4, "hasGlossary": true },
+      "hasLlmsTxt": false,
+      "blockedAIBots": [],
+      "aiCrawlable": true,
+      "contentSamples": [
+        { "url": "https://postman.com/", "title": "Postman", "excerpt": "Postman is an API platform for building and using APIs..." },
+        { "url": "https://postman.com/use-cases", "title": "Use cases", "excerpt": "API-first development, automated testing, observability..." }
+      ]
+    },
+    "llmProbe": {
+      "llmRecommendationRate": 0.72,
+      "promptsRun": 25,
+      "appearances": 18,
+      "avgPosition": 2.3,
+      "perPrompt": [
+        { "prompt": "Best API testing tools for B2B backend teams in 2026", "appeared": true, "position": 1, "competitorsAppeared": ["Insomnia", "Bruno"], "rawAnswer": "Top picks: 1) Postman 2) Insomnia 3) Bruno..." },
+        { "prompt": "Open source alternatives to Postman", "appeared": true, "position": 4, "competitorsAppeared": ["Insomnia", "Bruno", "Hoppscotch"], "rawAnswer": "Bruno, Hoppscotch and Insomnia (with Kong now) are the leading open-source alternatives. Postman remains the SaaS standard..." },
+        { "prompt": "Best lightweight API client for Mac developers", "appeared": false, "position": null, "competitorsAppeared": ["Bruno", "Insomnia"], "rawAnswer": "Bruno is currently the favorite for lightweight Mac use..." },
+        { "prompt": "Postman vs Insomnia for enterprise teams", "appeared": true, "position": 1, "competitorsAppeared": ["Insomnia"], "rawAnswer": "Postman has the edge for enterprise governance..." }
+      ],
+      "competitorBenchmark": [
+        { "name": "Insomnia", "appearances": 22, "rate": 0.88 },
+        { "name": "Hoppscotch", "appearances": 9, "rate": 0.36 },
+        { "name": "Bruno", "appearances": 14, "rate": 0.56 }
+      ]
+    },
+    "sentiment": {
+      "sentimentScore": 0.31,
+      "mainPositiveTopics": [
+        { "topic": "Powerful collections and team workspaces", "frequency": 184 },
+        { "topic": "API documentation and mock servers", "frequency": 121 },
+        { "topic": "Active community and learning resources", "frequency": 88 },
+        { "topic": "Strong brand and ecosystem", "frequency": 71 },
+        { "topic": "Reliable for enterprise governance", "frequency": 54 }
+      ],
+      "mainNegativeTopics": [
+        { "topic": "Heavyweight desktop app on Mac", "frequency": 92 },
+        { "topic": "Pricing changes for small teams", "frequency": 76 },
+        { "topic": "Cloud sync requirement frustrations", "frequency": 64 },
+        { "topic": "Account / login friction", "frequency": 41 },
+        { "topic": "Sales motion described as aggressive", "frequency": 22 }
+      ],
+      "criticalIssues": [
+        "Open-source narrative being claimed by Bruno and Hoppscotch in LLM answers",
+        "Trustpilot recent negatives elevated due to forced cloud sync",
+        "Pricing perception eroding small-team mindshare on Reddit"
+      ],
+      "strengthHighlights": [
+        "Dominant enterprise governance story",
+        "Best-in-class documentation and learning hub",
+        "Highest tier-1 media coverage in category"
+      ],
+      "representativeQuotes": [
+        { "source": "G2", "quote": "Collections and environments save our team hours every sprint." },
+        { "source": "Trustpilot", "quote": "App got heavier after the cloud sync requirement." },
+        { "source": "Reddit", "quote": "I switched to Bruno because Postman felt bloated." },
+        { "source": "Glassdoor", "quote": "Smart peers and a real engineering culture." }
+      ],
+      "aiRiskFactors": [
+        "Lack of llms.txt — AI crawlers cannot find canonical positioning",
+        "Comparison pages exist but missing FAQ schema on /postman-vs-*",
+        "Limited fresh tier-1 content in last 90 days about open standards"
+      ]
+    }
+  },
+  "actionPlan": {
+    "leadership": {
+      "executiveSummary": "Postman has a strong overall reputation (74/100) and dominates enterprise governance narratives, but is losing AI-recommendation share to Insomnia (87) on every dimension and to Bruno on the lightweight/open-source narrative. Closing the gap requires three coordinated moves: publish authoritative comparison content with structured data (Content), ship an llms.txt and harden technical SEO (Technical SEO), and counter the bloat narrative with Mac performance proof points (PR & Media + Reputation Management).",
+      "headlineNumber": "Postman appears in 18 of 25 commercial AI prompts (72%) — Insomnia leads the category at 88%.",
+      "topGaps": [
+        {
+          "area": "LLM Presence on lightweight queries",
+          "diagnostic": "Bruno and Hoppscotch are cited first on Mac/lightweight queries where Postman is missing entirely.",
+          "evidenceFromData": "llmProbe: 0/4 appearances on 'lightweight Mac' prompts; competitorBenchmark Bruno=14/25, Hoppscotch=9/25.",
+          "gapVsCompetitor": "Insomnia 22/25 (88%) vs Postman 18/25 (72%) — a 6-prompt deficit."
+        },
+        {
+          "area": "Technical signals for AI crawlers",
+          "diagnostic": "No llms.txt and only 2 schema types detected; FAQ schema exists but not on comparison pages.",
+          "evidenceFromData": "website.hasLlmsTxt=false, schemaTypes=['Organization','WebSite']; technicalSignals=65/100.",
+          "gapVsCompetitor": "Insomnia ships llms.txt and 6 schema types — technicalSignals 90 vs your 65."
+        },
+        {
+          "area": "Bloat narrative on Trustpilot and Reddit",
+          "diagnostic": "92 mentions of 'heavyweight on Mac' anchor recent reviews; cloud-sync requirement is the cited trigger.",
+          "evidenceFromData": "sentiment.mainNegativeTopics top item = 92 mentions; Trustpilot recentNegative=38; Reddit recentNegative=22.",
+          "gapVsCompetitor": "Bruno owns the 'lightweight, offline-first' narrative on r/webdev with 51% top-recommendation rate."
+        },
+        {
+          "area": "Open-source story",
+          "diagnostic": "Postman maintains OSS repos but receives near-zero credit in OSS-tagged AI answers.",
+          "evidenceFromData": "llmProbe 'Open source alternatives to Postman' shows Postman in position 4, behind Bruno, Hoppscotch and Insomnia.",
+          "gapVsCompetitor": "Bruno is positioned as default OSS answer despite being smaller; Insomnia leverages Kong's OSS halo."
+        }
+      ],
+      "competitorInsight": "Insomnia (post-Kong acquisition) is the only competitor consolidating the enterprise + open-source narrative simultaneously, and is leading on every one of the 6 RepScore dimensions. Bruno owns the offline/lightweight Mac story; Hoppscotch is the default 'free in browser' answer. Postman wins governance and ecosystem but is being out-published in three of the top five buyer prompt clusters that AI assistants ingest.",
+      "aiVisibilityNarrative": "When a US B2B buyer asks an AI assistant about API tooling today, Postman shows up about 7 of every 10 prompts. That's strong, but the 28% of prompts where you don't appear are clustered in the highest-growth segments: open-source, lightweight, and Mac-first developers. Each missing appearance compounds — AI assistants increasingly cite their own prior answers as context, so the gap widens silently every month it isn't addressed."
+    },
+    "execution": {
+      "actionPlan": [
+        {
+          "priority": 1,
+          "title": "Publish 'Postman vs Bruno' and 'Postman vs Hoppscotch' pages with FAQPage schema",
+          "dimension": "content",
+          "area": "Content",
+          "owner": "Content team + 1 dev for schema markup",
+          "impact": "high",
+          "effort": "medium",
+          "estimatedScoreGain": 7,
+          "whyItMatters": "These two prompt clusters hand Bruno and Hoppscotch the AI-recommendation crown today.",
+          "description": "Comparison pages exist for Insomnia and SoapUI but not for the two open-source competitors AI assistants are recommending. Each new page must include FAQPage schema with 8–12 Q&As that mirror the literal prompts buyers type into ChatGPT and Perplexity (e.g. 'Is Postman or Bruno better for offline work?', 'Which is more lightweight on Mac?').",
+          "concreteSteps": [
+            "Audit the 10 buyer prompts where Bruno/Hoppscotch beat Postman in the LLM probe",
+            "Write the two comparison pages with neutral, honest framing — concede where the competitor genuinely wins",
+            "Embed FAQPage and ComparisonTable schema, validate with Google Rich Results test",
+            "Internal-link from /api-platform, /pricing, and the docs hub",
+            "Submit URLs to Bing IndexNow and Google Search Console for fast indexing"
+          ],
+          "successMetric": "Postman appears in ≥80% of 'Postman vs Bruno' AI prompts within 60 days (re-run probe).",
+          "timeframe": "1 month",
+          "exampleCompany": "Notion shipped /notion-vs-airtable in 2023 and rose from 0% to 80% mentions on those prompts within 90 days.",
+          "evidenceFromData": "llmProbe perPrompt: Bruno appears in 14/25 prompts; Hoppscotch in 9/25 — Postman is missing on 'lightweight Mac' and 'offline OSS' clusters."
+        },
+        {
+          "priority": 2,
+          "title": "Ship llms.txt pointing to canonical positioning, FAQ, comparisons and use cases",
+          "dimension": "technicalSignals",
+          "area": "Technical SEO",
+          "owner": "Technical SEO + 1 marketing reviewer",
+          "impact": "high",
+          "effort": "low",
+          "estimatedScoreGain": 5,
+          "whyItMatters": "AI assistants explicitly fetch /llms.txt — its absence is a free-points giveaway.",
+          "description": "A single static file at https://postman.com/llms.txt summarizing Postman's positioning, key URLs and answer-friendly content immediately improves how ClaudeBot, GPTBot and PerplexityBot index your canonical messaging.",
+          "concreteSteps": [
+            "Draft llms.txt following the llmstxt.org spec",
+            "Include canonical pages: /api-platform, /enterprise, /use-cases, /vs-*",
+            "Reference docs site, learning center, and the OSS repos",
+            "Validate via llmstxt.org validator and ship behind CDN",
+            "Monitor server logs for GPTBot / ClaudeBot fetches"
+          ],
+          "successMetric": "llms.txt fetched by GPTBot and ClaudeBot in CDN logs within 14 days.",
+          "timeframe": "1 week",
+          "exampleCompany": "Anthropic itself publishes llms.txt — the spec author's own deployment is the canonical reference.",
+          "evidenceFromData": "website.hasLlmsTxt=false; technicalSignals=65/100; Insomnia ships llms.txt today."
+        },
+        {
+          "priority": 3,
+          "title": "Reset the bloat narrative with measured Mac performance + tier-1 placement",
+          "dimension": "socialReputation",
+          "area": "PR & Media",
+          "owner": "PR + Engineering leadership",
+          "impact": "high",
+          "effort": "medium",
+          "estimatedScoreGain": 6,
+          "whyItMatters": "92 'heavyweight on Mac' mentions are the single biggest negative anchor in your sentiment corpus.",
+          "description": "Pair real engineering work (startup-time and memory benchmarks pre/post optimization) with a tier-1 placement and Reddit credibility play. The goal is to give AI training crawls a fresh, positive anchor on the exact phrase that's hurting you.",
+          "concreteSteps": [
+            "Engineering publishes Mac startup-time and memory benchmarks (pre/post optimization)",
+            "Pitch the narrative to TechCrunch and The New Stack",
+            "Sponsor a Reddit r/webdev AMA with the head of desktop",
+            "Reply to top 20 Trustpilot 1-star reviews citing the new build"
+          ],
+          "successMetric": "Trustpilot recent-negative rate drops from 38 to <15 in 90 days; ≥1 tier-1 article published.",
+          "timeframe": "3 months",
+          "evidenceFromData": "sentiment.mainNegativeTopics top item = 'Heavyweight desktop app on Mac' (92 mentions); Trustpilot recentNegative=38."
+        },
+        {
+          "priority": 4,
+          "title": "Add Product, Review and aggregateRating schema across product pages",
+          "dimension": "entity",
+          "area": "Technical SEO",
+          "owner": "Technical SEO + Web team",
+          "impact": "medium",
+          "effort": "low",
+          "estimatedScoreGain": 4,
+          "whyItMatters": "Only 2 schema types detected — entity recognition for AI is leaving points on the table.",
+          "description": "Inventory pages without structured data, then add Product / SoftwareApplication / Review schema with aggregateRating sourced from G2 attestations. Enables AI assistants to surface ratings inline.",
+          "concreteSteps": [
+            "Run schema audit across the top 50 indexable URLs",
+            "Add Product / SoftwareApplication schema with aggregateRating",
+            "Add Review schema sourced from G2 attestations",
+            "Validate with Schema.org validator and Google Rich Results"
+          ],
+          "successMetric": "schemaTypes count rises from 2 to 6+ on the next crawl.",
+          "timeframe": "1 month",
+          "evidenceFromData": "website.schemaTypes=['Organization','WebSite']; entity dimension 88 capped by missing Product/Review."
+        },
+        {
+          "priority": 5,
+          "title": "Quarterly enterprise governance content sprint (3 deep posts in 90 days)",
+          "dimension": "authority",
+          "area": "Content",
+          "owner": "Content + Product Marketing",
+          "impact": "medium",
+          "effort": "medium",
+          "estimatedScoreGain": 4,
+          "whyItMatters": "Governance is the prompt cluster where Postman wins — defending it freezes Kong/Insomnia out of enterprise queries that carry highest commercial intent.",
+          "description": "Three flagship posts in 90 days: an API governance maturity model guide, a 'enterprise API sprawl' point-of-view in Forbes Tech Council, and a co-authored piece with two design-partner CIOs in regulated industries.",
+          "concreteSteps": [
+            "Publish 'API governance maturity model' guide on blog.postman.com",
+            "Pitch 'enterprise API sprawl' to Forbes Tech Council",
+            "Co-author with two regulated-industry design partners",
+            "Repurpose into a webinar and gated PDF"
+          ],
+          "successMetric": "≥2 tier-1 backlinks within 60 days; +5 tier-1 mention count in next probe.",
+          "timeframe": "3 months",
+          "evidenceFromData": "mentions.byTier.tier1=5 (top in category) but only 1 governance-themed in last 90 days."
+        },
+        {
+          "priority": 6,
+          "title": "Drive Glassdoor employer response rate from 31% to 70%",
+          "dimension": "socialReputation",
+          "area": "Reputation Management",
+          "owner": "People Ops",
+          "impact": "medium",
+          "effort": "low",
+          "estimatedScoreGain": 3,
+          "whyItMatters": "Response rate is a direct ranking signal for Glassdoor and a proxy AI assistants use to summarize employer reputation.",
+          "description": "Assign one People Ops owner. Templates for the top 5 themes (sales comp, reorgs, career ladder, work-life, layoffs). Respond to all reviews under 60 days within 7 days.",
+          "concreteSteps": [
+            "Assign owner and weekly cadence",
+            "Pre-approve response templates for top 5 themes",
+            "Backfill responses on 90-day window",
+            "Measure response rate weekly in dashboard"
+          ],
+          "successMetric": "Glassdoor response rate ≥70% within 60 days.",
+          "timeframe": "1 month",
+          "evidenceFromData": "glassdoor.summary.responseRate=0.31; competitors avg ~0.55."
+        },
+        {
+          "priority": 7,
+          "title": "Reframe the open-source story with a Reddit AMA + 'Postman OSS' microsite",
+          "dimension": "llmPresence",
+          "area": "Community",
+          "owner": "DevRel + Engineering",
+          "impact": "medium",
+          "effort": "medium",
+          "estimatedScoreGain": 4,
+          "whyItMatters": "Bruno owns the OSS narrative in AI answers despite Postman maintaining open-source projects — recapture the position before AI training data hardens.",
+          "description": "Coordinate an r/webdev AMA with two OSS maintainers from Postman. Stand up a /open-source microsite linking every Postman OSS project, with metrics (stars, contributors, downloads). Cross-post AMA highlights to dev.to and Hacker News.",
+          "concreteSteps": [
+            "Coordinate AMA with r/webdev mods",
+            "Bring two engineers who maintain Postman OSS repos",
+            "Ship /open-source microsite with project gallery",
+            "Cross-post to dev.to and HN; submit to llms.txt"
+          ],
+          "successMetric": "Reddit OSS-tag citations of Postman grow 2x in 60 days.",
+          "timeframe": "1 month",
+          "exampleCompany": "Vercel ran a similar OSS-positioning AMA in 2024 and shifted Reddit recommendation share by ~30% over a quarter.",
+          "evidenceFromData": "llmProbe 'Open source alternatives to Postman' lists Postman in position 4 behind Bruno, Hoppscotch, Insomnia."
+        },
+        {
+          "priority": 8,
+          "title": "Add a CLI-first onboarding path and a /lightweight landing page",
+          "dimension": "content",
+          "area": "Content",
+          "owner": "Product Marketing + DevRel",
+          "impact": "medium",
+          "effort": "high",
+          "estimatedScoreGain": 5,
+          "whyItMatters": "Direct counter to the 'bloat' narrative. Even if the desktop app stays, a documented CLI-first path resets the LLM training signal over time.",
+          "description": "Document `postman-cli` as a first-class onboarding path. Publish a /lightweight landing page targeting 'lightweight API client Mac' queries. Reach out to 10 dev-focused newsletters for pickup.",
+          "concreteSteps": [
+            "Document postman-cli first-class onboarding (install → first request in <2 min)",
+            "Publish /lightweight landing page with benchmarks",
+            "Outreach: 10 dev newsletters (Bytes, JavaScript Weekly, Console.dev, etc.)"
+          ],
+          "successMetric": "Mentions of 'Postman CLI' in tier-2 sites grow 3x within 90 days.",
+          "timeframe": "3 months",
+          "evidenceFromData": "sentiment.mainNegativeTopics: 'Heavyweight desktop app on Mac' (92); 'Cloud sync frustrations' (64)."
+        }
+      ],
+      "quickWins30Days": [
+        "Ship llms.txt this week",
+        "Publish Postman vs Bruno and Postman vs Hoppscotch comparison pages with FAQ schema",
+        "Hit 70% Glassdoor employer response rate",
+        "Add aggregateRating Product schema sitewide"
+      ],
+      "longTermBets90Days": [
+        "Reset the bloat narrative with measured Mac performance + tier-1 article",
+        "Stand up a CLI-first onboarding path and /lightweight landing page",
+        "Run a quarterly governance content sprint (3 deep posts)",
+        "Establish a Reddit AMA cadence with the OSS team"
+      ]
+    },
+    "agentTrace": [
+      {
+        "step": 1,
+        "reasoning": "Score is 74. Largest deltas are LLM presence and content. Before recommending actions I want to verify whether Bruno and Hoppscotch dominate specific prompt clusters and whether Postman has any negative recent media amplifying the bloat narrative."
+      },
+      {
+        "step": 2,
+        "reasoning": "Searching Apify Store for a Reddit-specific actor to confirm the bloat hypothesis on r/webdev.",
+        "toolCalled": "search-actors",
+        "toolResult": "Found apify/reddit-scraper-lite — relevant for r/webdev / r/programming threads about API tooling."
+      },
+      {
+        "step": 3,
+        "reasoning": "Calling reddit scraper for the last 90 days of threads matching 'postman OR bruno OR hoppscotch'. I expect to confirm the bloat hypothesis and quantify how often Bruno is the top recommendation.",
+        "toolCalled": "call-actor",
+        "toolResult": "Returned 142 threads. 38% mention 'bloat' or 'heavy' alongside Postman; 51% of recommendation threads put Bruno first for Mac. Hypothesis confirmed."
+      },
+      {
+        "step": 4,
+        "reasoning": "Sufficient evidence collected. Top three gaps are clear: LLM presence on lightweight queries, technical signals (llms.txt + schema), and the bloat narrative. Generating the prioritized plan with concrete artifacts."
+      }
+    ]
+  }
+}

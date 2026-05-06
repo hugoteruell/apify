@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "repscore-agent",
+  "title": "RepScore Agent — AI Recommendation Optimization",
+  "description": "Analyzes a company's reputation signals across multiple platforms and uses an autonomous Claude agent connected to the Apify MCP server to generate a prioritized action plan for getting recommended by AI assistants.",
+  "version": "0.0",
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "categories": ["AI", "MARKETING"],
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "fields": [],
+      "views": {}
+    }
+  }
+}

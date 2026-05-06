@@ -1,0 +1,37 @@
+{
+  "name": "repscore-agent",
+  "version": "0.0.1",
+  "description": "RepScore Agent — analyzes a company reputation and generates an action plan to be recommended by AI assistants.",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "tsx watch src/api/server.ts",
+    "actor": "tsx src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.75",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ai": "^6.0.0",
+    "apify": "^3.4.4",
+    "apify-client": "^2.13.0",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^4.21.0",
+    "puppeteer": "^24.43.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

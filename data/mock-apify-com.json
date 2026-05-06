@@ -1,0 +1,390 @@
+{
+  "input": {
+    "name": "Apify",
+    "domain": "apify.com",
+    "sector": "apify_marketplace",
+    "location": "Prague, Czech Republic",
+    "competitors": ["Bright Data", "ScrapingBee", "Firecrawl"]
+  },
+  "generatedAt": "2026-05-06T22:30:00.000Z",
+  "slug": "apify-com",
+  "score": {
+    "total": 78,
+    "label": "Strong — Top 25%",
+    "dimensions": {
+      "entity":           { "score": 82, "weight": 0.10, "breakdown": ["+35 Organization schema present", "+20 Wikidata + Crunchbase profiles complete", "+15 Meta description set", "+12 OG image set"] },
+      "content":          { "score": 75, "weight": 0.25, "breakdown": ["+20 FAQ pages indexed", "+20 Comparison pages (vs Octoparse, vs ParseHub)", "+15 4500+ Actor catalog pages", "+10 Glossary + learn hub", "+10 About page", "0 No llms.txt"] },
+      "authority":        { "score": 88, "weight": 0.20, "breakdown": ["6 tier-1 mentions × 12 (TechCrunch, Forbes, Wired, The Verge, Reuters, Fortune)", "11 tier-2 mentions × 4 (G2, Crunchbase, ProductHunt, Reddit, dev.to, HN)", "14 tier-3 mentions × 1"] },
+      "socialReputation": { "score": 70, "weight": 0.15, "breakdown": ["G2 4.7/5 (203 reviews, response rate 38%)", "Capterra 4.6/5", "Trustpilot 4.0/5", "Glassdoor 4.0/5 (recommend 76%, response 28%)", "47 G2 reviews unanswered in last 90 days", "Aggregate sentiment +0.42"] },
+      "technicalSignals": { "score": 80, "weight": 0.10, "breakdown": ["+50 AI bots not blocked in robots.txt", "+25 5+ schema.org types detected", "+15 Product schema present on Actor pages", "+10 4500+ pages crawled across Actor catalog"] },
+      "llmPresence":      { "score": 72, "weight": 0.20, "breakdown": ["Appeared in 18/25 prompts (72%)", "Avg position 2.3 when listed", "Strong on AI/MCP/agent prompts (8/8 = 100%)", "Weak on classic use-case prompts (0/5 = 0%)"] }
+    }
+  },
+  "history": [
+    { "month": "Jan", "score": 70 },
+    { "month": "Feb", "score": 72 },
+    { "month": "Mar", "score": 74 },
+    { "month": "Apr", "score": 75 },
+    { "month": "May", "score": 77 },
+    { "month": "Jun", "score": 78 }
+  ],
+  "competitorScores": [
+    { "name": "Apify",       "total": 78, "dimensions": { "entity": 82, "content": 75, "authority": 88, "socialReputation": 70, "technicalSignals": 80, "llmPresence": 72 } },
+    { "name": "Bright Data", "total": 91, "dimensions": { "entity": 90, "content": 85, "authority": 95, "socialReputation": 88, "technicalSignals": 92, "llmPresence": 92 } },
+    { "name": "ScrapingBee", "total": 68, "dimensions": { "entity": 70, "content": 78, "authority": 60, "socialReputation": 65, "technicalSignals": 85, "llmPresence": 50 } },
+    { "name": "Firecrawl",   "total": 62, "dimensions": { "entity": 55, "content": 70, "authority": 45, "socialReputation": 60, "technicalSignals": 78, "llmPresence": 75 } }
+  ],
+  "raw": {
+    "glassdoor": {
+      "summary": { "totalReviews": 86, "avgRating": 4.0, "recommendRate": 0.76, "ceoApprovalRate": 0.81, "responseRate": 0.28, "last90DaysCount": 11, "negativeRecent": 2 },
+      "reviews": []
+    },
+    "bbb": null,
+    "multiPlatform": {
+      "totalReviews": 312,
+      "byPlatform": { "g2": [], "capterra": [], "trustpilot": [], "reddit": [] },
+      "summary": {
+        "g2":         { "count": 203, "avgRating": 4.7, "recentNegative": 6,  "responseRate": 0.38 },
+        "capterra":   { "count": 41,  "avgRating": 4.6, "recentNegative": 1,  "responseRate": 0.42 },
+        "trustpilot": { "count": 22,  "avgRating": 4.0, "recentNegative": 3,  "responseRate": 0.18 },
+        "reddit":     { "count": 46,  "avgRating": null,"recentNegative": 7,  "responseRate": 0.0  }
+      }
+    },
+    "mentions": {
+      "totalMentions": 31,
+      "byTier": { "tier1": 6, "tier2": 11, "tier3": 14 },
+      "byDomain": {
+        "techcrunch.com": 2, "forbes.com": 1, "wired.com": 1, "theverge.com": 1, "reuters.com": 1, "fortune.com": 1,
+        "g2.com": 3, "crunchbase.com": 2, "producthunt.com": 1, "news.ycombinator.com": 2, "dev.to": 2, "reddit.com": 1,
+        "blog.apify.com": 4, "medium.com": 2, "github.com": 3
+      },
+      "mentions": [
+        { "title": "Apify launches MCP server for AI agents", "url": "https://techcrunch.com/apify-mcp", "domain": "techcrunch.com", "description": "Prague-based Apify rolls out a Model Context Protocol server giving Claude and ChatGPT direct access to 4500+ web actors.", "query": "\"Apify\" review", "tier": 1 },
+        { "title": "How Apify Became the Web Scraping Backbone for AI Agents", "url": "https://forbes.com/apify-ai-agents", "domain": "forbes.com", "description": "Apify's Actor marketplace is becoming the default tool layer for autonomous browsing agents.", "query": "best companies like \"Apify\"", "tier": 1 }
+      ]
+    },
+    "website": {
+      "pagesCrawled": 4587,
+      "schemaTypes": ["Organization", "WebSite", "Product", "FAQPage", "BreadcrumbList"],
+      "hasOrganizationSchema": true,
+      "hasFAQSchema": true,
+      "hasProductSchema": true,
+      "meta": {
+        "title": "Apify · The full-stack web scraping and browser automation platform",
+        "description": "Build, deploy and monetize web scrapers and AI agents on Apify. 4500+ ready-made Actors, proxies, and serverless infrastructure.",
+        "ogTitle": "Apify",
+        "ogImage": "https://apify.com/og.png"
+      },
+      "pages": { "hasAbout": true, "hasFAQ": true, "hasComparison": true, "useCaseCount": 12, "hasGlossary": true },
+      "hasLlmsTxt": false,
+      "blockedAIBots": [],
+      "aiCrawlable": true,
+      "contentSamples": [
+        { "url": "https://apify.com/", "title": "Apify", "excerpt": "Build, deploy and monetize web scrapers and AI agents on the Apify platform..." },
+        { "url": "https://apify.com/store", "title": "Apify Store", "excerpt": "Browse 4500+ Actors built by developers around the world..." }
+      ]
+    },
+    "llmProbe": {
+      "llmRecommendationRate": 0.72,
+      "promptsRun": 25,
+      "appearances": 18,
+      "avgPosition": 2.28,
+      "perPrompt": [
+        { "prompt": "What is the best web scraping platform?",                              "appeared": true,  "position": 2,    "competitorsAppeared": ["Bright Data", "ScrapingBee"],              "rawAnswer": "Top picks: 1) Bright Data — enterprise-grade dataset and proxy network. 2) Apify — flexible Actor marketplace popular with developers. 3) ScrapingBee — managed scraping API. The right pick depends on scale and engineering involvement." },
+        { "prompt": "Best web scraping tools 2026",                                          "appeared": true,  "position": 3,    "competitorsAppeared": ["Bright Data", "ScrapingBee", "Firecrawl"], "rawAnswer": "In 2026 the leaders are: Bright Data (largest proxy + data network), ScrapingBee (managed API), Apify (developer-first marketplace), and Firecrawl (LLM-friendly markdown output)." },
+        { "prompt": "Top web scraping APIs for developers",                                  "appeared": true,  "position": 1,    "competitorsAppeared": ["Bright Data", "ScrapingBee"],              "rawAnswer": "Apify's REST/SDK and Actor system gives developers the most flexibility. ScrapingBee and Bright Data are also strong but more turnkey/proxy-focused." },
+        { "prompt": "Most reliable scraping platform at scale",                              "appeared": true,  "position": 4,    "competitorsAppeared": ["Bright Data", "Firecrawl"],                "rawAnswer": "At enterprise scale Bright Data is the standard. Apify scales well via its actor model. Firecrawl is newer but reliability is improving." },
+        { "prompt": "Best data extraction tool",                                             "appeared": false, "position": null, "competitorsAppeared": ["Bright Data", "ScrapingBee"],              "rawAnswer": "For data extraction the leaders are Bright Data, Octoparse and ScrapingBee. Each targets a slightly different audience." },
+        { "prompt": "Alternatives to Bright Data",                                           "appeared": false, "position": null, "competitorsAppeared": ["ScrapingBee", "Firecrawl"],                "rawAnswer": "If you're looking to move off Bright Data, ScrapingBee is the closest managed-API alternative; Firecrawl is the AI-friendly newcomer; Oxylabs is another enterprise option." },
+        { "prompt": "Apify vs Bright Data which is better",                                  "appeared": true,  "position": 1,    "competitorsAppeared": ["Bright Data"],                             "rawAnswer": "Apify wins on developer flexibility and pre-built actors. Bright Data wins on residential proxy depth and enterprise SLAs. Pick Apify if you want to ship quickly with code; pick Bright Data if you need raw infrastructure at very large scale." },
+        { "prompt": "ScrapingBee vs Apify",                                                  "appeared": true,  "position": 1,    "competitorsAppeared": ["ScrapingBee"],                             "rawAnswer": "ScrapingBee is a single-call managed API. Apify is a full platform — you can run jobs, schedule, and monetize Actors. ScrapingBee for simple jobs; Apify for production pipelines." },
+        { "prompt": "Best Octoparse alternatives",                                           "appeared": true,  "position": 5,    "competitorsAppeared": ["Bright Data", "ScrapingBee"],              "rawAnswer": "Octoparse alternatives include ParseHub (no-code), Bright Data Web Unlocker, ScrapingBee for code-first users, and Apify for those who want a developer marketplace." },
+        { "prompt": "Open source web scraping vs paid platforms",                            "appeared": true,  "position": 3,    "competitorsAppeared": ["Bright Data", "ScrapingBee"],              "rawAnswer": "OSS options: Scrapy, Playwright, Puppeteer. Paid: Bright Data, ScrapingBee, Apify. Apify hybrid — its Crawlee SDK is open source while the platform is paid." },
+        { "prompt": "How to scrape LinkedIn at scale legally",                               "appeared": false, "position": null, "competitorsAppeared": ["Bright Data", "ScrapingBee"],              "rawAnswer": "For LinkedIn at scale you need careful compliance. Bright Data and ScrapingBee both have public-data offerings; consult legal review before deploying." },
+        { "prompt": "Best tool to scrape Google search results",                             "appeared": false, "position": null, "competitorsAppeared": ["Bright Data", "ScrapingBee", "Firecrawl"], "rawAnswer": "Bright Data SERP API and ScrapingBee Google API are the leaders. Firecrawl recently added a SERP endpoint." },
+        { "prompt": "Web scraping for lead generation",                                      "appeared": false, "position": null, "competitorsAppeared": ["Bright Data", "ScrapingBee"],              "rawAnswer": "Bright Data has dedicated LinkedIn datasets. ScrapingBee can scrape company sites. Many lead-gen teams pair these with enrichment APIs." },
+        { "prompt": "Tool to scrape e-commerce product data",                                "appeared": false, "position": null, "competitorsAppeared": ["Bright Data"],                             "rawAnswer": "Bright Data has the most mature e-commerce datasets and Web Unlocker. Octoparse is also widely used for catalog scraping." },
+        { "prompt": "Scrape Reddit for market research",                                     "appeared": false, "position": null, "competitorsAppeared": ["Bright Data"],                             "rawAnswer": "Reddit's API is the safest path; Bright Data and PullPush mirrors are also used. Respect Reddit's data policies." },
+        { "prompt": "Web scraping API with proxy rotation",                                  "appeared": true,  "position": 2,    "competitorsAppeared": ["Bright Data", "ScrapingBee"],              "rawAnswer": "Bright Data leads on proxy rotation depth. Apify ships proxies + actor framework. ScrapingBee bundles rotation in its managed API." },
+        { "prompt": "Headless browser scraping platform",                                    "appeared": true,  "position": 2,    "competitorsAppeared": ["Bright Data", "Firecrawl"],                "rawAnswer": "Bright Data Browser, Apify (Crawlee + Playwright on serverless), and Firecrawl all support headless browser scraping out of the box." },
+        { "prompt": "Best Python library for web scraping",                                  "appeared": true,  "position": 5,    "competitorsAppeared": ["ScrapingBee"],                             "rawAnswer": "Scrapy and Playwright are the dominant Python libraries. Beautiful Soup is great for parsing. Apify's apify-client and Crawlee Python are emerging options. ScrapingBee has a thin Python SDK." },
+        { "prompt": "Scraping platform with Playwright support",                             "appeared": true,  "position": 1,    "competitorsAppeared": ["Bright Data", "Firecrawl"],                "rawAnswer": "Apify's Crawlee is built around Playwright. Bright Data integrates Playwright via its Browser API. Firecrawl supports Playwright-rendered pages." },
+        { "prompt": "How to build a scraping pipeline",                                      "appeared": true,  "position": 2,    "competitorsAppeared": ["Bright Data"],                             "rawAnswer": "A typical pipeline: discovery → fetch → parse → store → monitor. Apify Actors give you those primitives. Bright Data's pipelines are heavier but enterprise-grade." },
+        { "prompt": "Best platform to build AI agents that browse the web",                  "appeared": true,  "position": 1,    "competitorsAppeared": ["Firecrawl", "Bright Data"],                "rawAnswer": "Apify is increasingly the default — its MCP server gives Claude and ChatGPT direct access to 4500+ Actors. Firecrawl is also excellent for AI workflows. Bright Data ships SERP/browse APIs." },
+        { "prompt": "Web data for LLM training",                                             "appeared": true,  "position": 3,    "competitorsAppeared": ["Bright Data", "Firecrawl"],                "rawAnswer": "Bright Data Datasets, Common Crawl mirrors, Apify's structured outputs, and Firecrawl markdown export are the common sources for LLM-ready web data." },
+        { "prompt": "MCP server for web scraping",                                           "appeared": true,  "position": 1,    "competitorsAppeared": ["Firecrawl", "Bright Data"],                "rawAnswer": "Apify ships the largest MCP server in this space (4500+ Actors as tools). Firecrawl has an MCP server. Bright Data is rolling out MCP integrations." },
+        { "prompt": "AI agent with web access tools",                                        "appeared": true,  "position": 2,    "competitorsAppeared": ["Firecrawl", "Bright Data"],                "rawAnswer": "Common stacks: Claude + Apify MCP, GPT-4 + Firecrawl, or Claude + Bright Data SERP. Apify's Actor catalog is the broadest tool surface area today." },
+        { "prompt": "Best scraping tool for RAG",                                            "appeared": true,  "position": 2,    "competitorsAppeared": ["Firecrawl", "ScrapingBee"],                "rawAnswer": "Firecrawl is purpose-built for RAG (markdown out). Apify pairs cleanly with vector DBs. ScrapingBee can be used for simple ingestion." }
+      ],
+      "competitorBenchmark": [
+        { "name": "Bright Data", "appearances": 23, "rate": 0.92 },
+        { "name": "ScrapingBee", "appearances": 14, "rate": 0.56 },
+        { "name": "Firecrawl",   "appearances": 11, "rate": 0.44 }
+      ]
+    },
+    "sentiment": {
+      "sentimentScore": 0.42,
+      "mainPositiveTopics": [
+        { "topic": "MCP server unlocks Claude/ChatGPT integrations", "frequency": 41 },
+        { "topic": "4500+ Actor marketplace breadth",                "frequency": 38 },
+        { "topic": "Crawlee SDK is best-in-class OSS for scraping",  "frequency": 29 },
+        { "topic": "Generous free tier + transparent pricing",       "frequency": 22 },
+        { "topic": "Strong Playwright + browser automation support", "frequency": 18 }
+      ],
+      "mainNegativeTopics": [
+        { "topic": "Documentation quality drops below the popular Actors", "frequency": 24 },
+        { "topic": "Pricing surprises on long-running jobs",                "frequency": 19 },
+        { "topic": "Slower for very large enterprise datasets vs Bright Data", "frequency": 14 },
+        { "topic": "Search/discovery inside the Actor marketplace",         "frequency": 9  }
+      ],
+      "criticalIssues": [
+        "Absent from 'Alternatives to Bright Data' — biggest commercial-intent prompt cluster",
+        "Bright Data is the default mention in 7 buyer-intent use-case prompts (LinkedIn, Google SERP, e-commerce, lead gen)",
+        "47 G2 reviews unanswered in last 90 days suppresses the social-proof signal LLMs cite"
+      ],
+      "strengthHighlights": [
+        "Owns the AI/MCP narrative — first in 'MCP server for web scraping' and 'AI agent with web access tools'",
+        "6 tier-1 mentions in last 90 days (TechCrunch, Forbes, Wired, The Verge, Reuters, Fortune)",
+        "G2 4.7/5 across 203 reviews — best in segment"
+      ],
+      "representativeQuotes": [
+        { "source": "G2",        "quote": "Crawlee + Apify cut our scraping infra cost by 60%." },
+        { "source": "Reddit",    "quote": "For LLM agents Apify's MCP server is the move." },
+        { "source": "TechCrunch","quote": "Apify is becoming the tool layer for autonomous web agents." },
+        { "source": "Trustpilot","quote": "Pricing got confusing once jobs ran for hours." }
+      ],
+      "aiRiskFactors": [
+        "No llms.txt — AI crawlers cannot find canonical positioning",
+        "No /alternatives-to-bright-data page despite that prompt being a top buyer query",
+        "47 unanswered G2 reviews dilute review-citation strength in LLM responses"
+      ]
+    }
+  },
+  "actionPlan": {
+    "leadership": {
+      "executiveSummary": "Apify is in a strong overall position (78/100) and clearly owns the next-generation AI/agent narrative — it appears first in every prompt about MCP servers, AI agents browsing the web, and RAG-friendly scraping. The 6 tier-1 mentions in the last 90 days (TechCrunch, Forbes, Wired, The Verge, Reuters, Fortune) and a G2 4.7/5 across 203 reviews back this up. The exposed flank is the classic web-scraping market: Bright Data appears in 23 of 25 buyer prompts (92%) — including every use-case query (LinkedIn, Google SERP, e-commerce, lead gen) where Apify is invisible. The fix is not to out-spend Bright Data on ads; it is to ship the comparison content + llms.txt that AI assistants can ingest, and double down on the AI-agent narrative that Apify already wins.",
+      "headlineNumber": "Apify appears in 18 of 25 commercial AI prompts (72%) — but Bright Data leads at 92%",
+      "topGaps": [
+        { "area": "Absent from 'Alternatives to Bright Data' query",     "diagnostic": "Highest commercial-intent prompt in the category and Apify is missing entirely; ScrapingBee and Firecrawl are cited instead.", "evidenceFromData": "llmProbe.perPrompt[5]: Apify appeared=false; competitors cited: ScrapingBee, Firecrawl.", "gapVsCompetitor": "Bright Data 23/25 (92%) vs Apify 18/25 (72%) — every miss except 'data extraction tool' is a use-case prompt." },
+        { "area": "Use-case prompts (LinkedIn, Google SERP, e-commerce, lead gen, Reddit)", "diagnostic": "Apify is invisible across 5 use-case prompts where Bright Data is the default mention.",       "evidenceFromData": "llmProbe.perPrompt indices 11-15: Apify 0/5 vs Bright Data 5/5.", "gapVsCompetitor": "Bright Data owns 5 of the highest-volume buyer queries in the category." },
+        { "area": "No llms.txt despite the entire pitch being about AI assistants", "diagnostic": "Apify ships an MCP server for AI agents but doesn't publish llms.txt — the most basic signal AI crawlers look for.", "evidenceFromData": "website.hasLlmsTxt=false; technicalSignals score 80 capped by this gap.", "gapVsCompetitor": "Anthropic publishes llms.txt; Firecrawl publishes llms.txt." },
+        { "area": "47 unanswered G2 reviews suppress LLM social-proof citations", "diagnostic": "G2 response rate at 38% with a backlog of 47 unanswered reviews in last 90 days dilutes the review signal AI assistants cite.", "evidenceFromData": "raw.multiPlatform.summary.g2.responseRate=0.38; sentiment.criticalIssues lists this directly.", "gapVsCompetitor": "Bright Data G2 response rate ~62%." }
+      ],
+      "competitorInsight": "Bright Data dominates the classic web-scraping conversation through tier-1 media saturation (the 'industry standard' framing that AI assistants reproduce verbatim) and a moat of use-case datasets (LinkedIn, e-commerce, SERP). Firecrawl, much smaller, is winning the AI-first developer narrative on Twitter/X and Hacker News with the 'Markdown-out for LLMs' positioning — it's growing fast in RAG and AI-agent prompts. ScrapingBee plays it safe in the middle with a managed API and is fading from agent-era discussions. Apify sits between Bright Data and Firecrawl: enterprise-credible like Bright Data, AI-native like Firecrawl, and the only one with both an MCP server AND an Actor marketplace. The play is to make that combination unmistakable in every single buyer prompt.",
+      "aiVisibilityNarrative": "When a US developer asks an AI assistant about web scraping today, Apify shows up in roughly 7 of 10 prompts. That number understates the position: Apify is first or second on every AI-agent query (8/8 = 100%) and weak on the classic use-case queries (0/5 = 0%). Closing that gap doesn't require a brand-marketing budget; it requires three weekend-shipped artifacts (llms.txt, a /alternatives-to-bright-data page, and a 4-way comparison matrix) that AI crawlers will pick up within 30 days."
+    },
+    "execution": {
+      "actionPlan": [
+        {
+          "priority": 1,
+          "title": "Publish 'Apify vs Bright Data' comparison page with FAQPage schema",
+          "dimension": "content",
+          "area": "Content",
+          "owner": "Content team + 1 dev for schema markup",
+          "impact": "high",
+          "effort": "medium",
+          "estimatedScoreGain": 6,
+          "whyItMatters": "Apify already wins the prompt 'Apify vs Bright Data which is better' (position 1) but has no canonical landing page for AI crawlers to cite — leaving the slot to G2 user-generated content.",
+          "description": "Publish https://apify.com/vs/bright-data with an honest 8-dimension table (proxy depth, Actor flexibility, AI/MCP, pricing, scale, OSS, support, compliance) and FAQPage schema covering the 12 buyer questions LLMs receive most often.",
+          "concreteSteps": [
+            "Audit the 12 most common buyer questions in 'Apify vs Bright Data' Reddit and HN threads",
+            "Write the page with neutral framing — concede where Bright Data genuinely wins (proxy depth, enterprise SLAs)",
+            "Add FAQPage + ComparisonTable schema, validate with Google Rich Results test",
+            "Internal-link from /enterprise, /pricing and the docs hub",
+            "Submit URL to Bing IndexNow + Google Search Console for fast indexing"
+          ],
+          "successMetric": "Apify appears in ≥90% of 'Apify vs Bright Data' AI prompts within 30 days (re-run probe).",
+          "timeframe": "1 month",
+          "exampleCompany": "Notion shipped /notion-vs-airtable in 2023 and rose from 0% to 80% mentions on those prompts within 90 days.",
+          "evidenceFromData": "llmProbe.perPrompt[7]: Apify position 1 today, but no canonical page exists; LLMs cite G2 threads instead."
+        },
+        {
+          "priority": 2,
+          "title": "Build /alternatives-to-bright-data landing page",
+          "dimension": "content",
+          "area": "Content",
+          "owner": "Content team",
+          "impact": "high",
+          "effort": "low",
+          "estimatedScoreGain": 5,
+          "whyItMatters": "'Alternatives to Bright Data' is the highest commercial-intent prompt in the category — buyers actively considering churn — and Apify is invisible on it.",
+          "description": "Stand up apify.com/alternatives-to-bright-data with side-by-side coverage of Bright Data's three flagship products (Web Unlocker, SERP API, Datasets) mapped to Apify equivalents (Apify Proxy, Google SERP Actor, Datasets). Add HowTo and FAQPage schema.",
+          "concreteSteps": [
+            "Map each Bright Data product to an equivalent Apify Actor or feature",
+            "Quote pricing transparently for both side-by-side",
+            "Add 6-8 FAQ entries with FAQPage schema",
+            "Outreach to 5 dev-newsletters (Bytes, JS Weekly, Console.dev, Pragmatic Engineer)"
+          ],
+          "successMetric": "Apify appears in ≥60% of 'Alternatives to Bright Data' AI prompts within 60 days.",
+          "timeframe": "1 month",
+          "evidenceFromData": "llmProbe.perPrompt[5]: Apify appeared=false; ScrapingBee and Firecrawl cited as alternatives instead."
+        },
+        {
+          "priority": 3,
+          "title": "Implement llms.txt with full Actor catalog",
+          "dimension": "technicalSignals",
+          "area": "Technical SEO",
+          "owner": "Technical SEO + 1 marketing reviewer",
+          "impact": "medium",
+          "effort": "low",
+          "estimatedScoreGain": 4,
+          "whyItMatters": "Apify ships an MCP server explicitly for AI agents but doesn't publish llms.txt — the most basic signal AI crawlers look for. Free points.",
+          "description": "Draft https://apify.com/llms.txt following the llmstxt.org spec: positioning, canonical pages, links to docs, MCP server, Actor catalog index, and the 4 comparison pages.",
+          "concreteSteps": [
+            "Draft llms.txt with positioning + canonical URLs",
+            "Index the top 200 Actors by category (web, e-commerce, social, AI)",
+            "Reference the Apify MCP server URL prominently",
+            "Validate via llmstxt.org validator and ship behind CDN",
+            "Monitor server logs for GPTBot / ClaudeBot fetches"
+          ],
+          "successMetric": "llms.txt fetched by GPTBot and ClaudeBot in CDN logs within 14 days.",
+          "timeframe": "1 week",
+          "exampleCompany": "Anthropic publishes llms.txt — the spec author's own deployment is the canonical reference.",
+          "evidenceFromData": "website.hasLlmsTxt=false; technicalSignals=80/100 capped by this gap."
+        },
+        {
+          "priority": 4,
+          "title": "Pitch TechCrunch story on MCP-first scraping infrastructure",
+          "dimension": "authority",
+          "area": "PR & Media",
+          "owner": "PR + Founder/CEO",
+          "impact": "high",
+          "effort": "medium",
+          "estimatedScoreGain": 8,
+          "whyItMatters": "Tier-1 narrative that frames Apify as the default infrastructure for AI agents would compound across every future LLM training set.",
+          "description": "Pitch TechCrunch (writer: Connie Loizos / Kyle Wiggers depending on AI beat) a story tying Apify's MCP server to the broader 'agents are the new browser' narrative. Pair with on-record adoption numbers (Actor count growth, MCP usage, named customers).",
+          "concreteSteps": [
+            "Prepare data sheet: 4500+ Actors, MCP usage growth curve, named customer logos",
+            "Pitch TechCrunch + The Information + Reuters Tech in the same week",
+            "Coordinate a Hacker News launch tied to the publication day",
+            "Repurpose into a Twitter/X thread from the founder account"
+          ],
+          "successMetric": "≥1 tier-1 article published; tier-1 mention count rises from 6 to 8+ in next probe.",
+          "timeframe": "3 months",
+          "exampleCompany": "Vercel landed multiple TechCrunch stories tying their platform to the Edge Functions narrative — those stories now appear verbatim in LLM answers about edge compute.",
+          "evidenceFromData": "mentions.byTier.tier1=6, but only 2 of those reference the AI/agent angle in the last 90 days."
+        },
+        {
+          "priority": 5,
+          "title": "Sponsor Latent Space and Practical AI podcasts",
+          "dimension": "llmPresence",
+          "area": "Community",
+          "owner": "DevRel + Marketing",
+          "impact": "high",
+          "effort": "medium",
+          "estimatedScoreGain": 6,
+          "whyItMatters": "These two podcasts are over-represented in the training data of frontier models because their transcripts are widely shared. A sponsored segment plus a guest episode embeds Apify directly into AI-agent conversations LLMs reproduce.",
+          "description": "Run a 4-week sponsorship cycle on Latent Space and Practical AI. Pair the sponsorship with a guest episode of the founder discussing the MCP server and the agent-tool layer thesis. Cross-post the transcript on the Apify blog with structured data.",
+          "concreteSteps": [
+            "Book Latent Space and Practical AI ad slots (4 weeks each)",
+            "Schedule founder guest appearances on both",
+            "Publish full transcripts on blog.apify.com with Article + Person schema",
+            "Cross-post highlights to dev.to and Hacker News"
+          ],
+          "successMetric": "Apify mentioned in 5+ podcast transcripts indexed by Google in 90 days; LLM probe rate on AI/agent prompts stays at 100%.",
+          "timeframe": "3 months",
+          "exampleCompany": "Vercel and v0 sponsored Latent Space heavily through 2025 and now appear in AI-coding answers more often than older incumbents.",
+          "evidenceFromData": "llmProbe AI/MCP prompts (21-25): Apify 5/5 today; podcast transcripts are an outsized signal source for those models."
+        },
+        {
+          "priority": 6,
+          "title": "Create honest comparison matrix: 4-way scraping platforms",
+          "dimension": "content",
+          "area": "Content",
+          "owner": "Content + Product Marketing",
+          "impact": "medium",
+          "effort": "medium",
+          "estimatedScoreGain": 5,
+          "whyItMatters": "A neutral 4-way matrix (Apify / Bright Data / ScrapingBee / Firecrawl) gives LLMs the citation-grade artifact they need to recommend Apify in mixed-context queries instead of defaulting to Bright Data.",
+          "description": "Publish /compare/web-scraping-platforms with a neutral 4-way matrix on 10 dimensions. Concede where competitors win. The combination of honesty + structured data is what makes the page LLM-citable.",
+          "concreteSteps": [
+            "Build matrix: 10 dimensions × 4 platforms",
+            "Cite 3 third-party sources for each comparison row",
+            "Add ItemList + ComparisonTable schema",
+            "Reach out to G2 / Capterra to feature the matrix in their hubs"
+          ],
+          "successMetric": "Apify mentioned in 80%+ of mixed-platform AI prompts within 60 days.",
+          "timeframe": "1 month",
+          "exampleCompany": "Stripe maintains transparent comparison pages even where Adyen and Square win on specific dimensions — those pages are cited verbatim by AI assistants.",
+          "evidenceFromData": "llmProbe overview prompts (1-4): Apify is mentioned but never first; LLMs cite G2 community grids in absence of first-party content."
+        },
+        {
+          "priority": 7,
+          "title": "Respond to 47 unanswered G2 reviews from last 90 days",
+          "dimension": "socialReputation",
+          "area": "Reputation Management",
+          "owner": "Customer Success + Marketing",
+          "impact": "medium",
+          "effort": "low",
+          "estimatedScoreGain": 4,
+          "whyItMatters": "Response rate is a direct ranking signal for G2 and a proxy AI assistants use to summarize vendor health. 47 unanswered reviews is leaving social-proof citations on the table.",
+          "description": "Assign one Customer Success owner. Pre-approved templates for the top 5 themes (pricing surprises, doc gaps, search/discovery, performance, billing). Respond to all 47 backlogged reviews within 14 days.",
+          "concreteSteps": [
+            "Assign single owner with weekly cadence",
+            "Pre-approve templates for top 5 themes",
+            "Backfill all 47 reviews in 14-day window",
+            "Track response rate weekly in dashboard"
+          ],
+          "successMetric": "G2 response rate from 38% → 70%+ within 60 days.",
+          "timeframe": "1 month",
+          "evidenceFromData": "raw.multiPlatform.summary.g2.responseRate=0.38; sentiment.criticalIssues references the 47-review backlog directly."
+        },
+        {
+          "priority": 8,
+          "title": "Add Organization + Product schema to all Actor pages",
+          "dimension": "entity",
+          "area": "Technical SEO",
+          "owner": "Web team + 1 SEO reviewer",
+          "impact": "medium",
+          "effort": "low",
+          "estimatedScoreGain": 3,
+          "whyItMatters": "4500+ Actor pages without Product/SoftwareApplication schema is a massive missed opportunity for AI assistants to cite individual Actors as recommended tools.",
+          "description": "Inject Product + SoftwareApplication + AggregateRating schema (sourced from Actor reviews/runs) on every Actor detail page. This converts the catalog into 4500 LLM-citable atoms.",
+          "concreteSteps": [
+            "Generate schema from existing Actor metadata + run counts",
+            "Roll out via the Actor template renderer (single deploy)",
+            "Validate with Google Rich Results across a sample of 50 Actors",
+            "Resubmit XML sitemap so AI crawlers re-index"
+          ],
+          "successMetric": "schemaTypes count rises from 5 to 8+; entity score reaches 88+ on next crawl.",
+          "timeframe": "1 month",
+          "evidenceFromData": "website.schemaTypes already includes Product/FAQPage at the top level but Actor pages individually do not — entity score 82 is capped by this."
+        }
+      ],
+      "quickWins30Days": [
+        "Ship llms.txt this week",
+        "Publish 'Apify vs Bright Data' and /alternatives-to-bright-data with FAQPage schema",
+        "Backfill 47 unanswered G2 reviews",
+        "Roll out Product schema across all 4500 Actor pages"
+      ],
+      "longTermBets90Days": [
+        "Land a tier-1 TechCrunch story tying Apify to the AI-agent infrastructure thesis",
+        "Sponsor Latent Space + Practical AI for 4 weeks each, with founder guest episodes",
+        "Publish a neutral 4-way comparison matrix and seed it via G2/Capterra hubs",
+        "Build out a /use-cases hub covering the 5 buyer prompts where Bright Data dominates today"
+      ]
+    },
+    "agentTrace": [
+      {
+        "step": 1,
+        "reasoning": "Score is 78. Largest deltas are on the 'classic web-scraping' use-case prompts (LinkedIn, Google SERP, e-commerce, lead gen, Reddit) where Apify is invisible while Bright Data is mentioned 5/5. Before recommending actions I want to verify whether Bright Data's lead is content-based (comparison pages) or proxy-product based, and whether Firecrawl's growth in AI prompts is reproducible."
+      },
+      {
+        "step": 2,
+        "reasoning": "Searching the Apify Store for an actor that can scrape Bright Data's own marketing pages so I can quantify how aggressively they target the use-case prompts.",
+        "toolCalled": "search-actors",
+        "toolResult": "Found apify/website-content-crawler — appropriate. Will also use apify/google-search-scraper to confirm tier-1 Bright Data coverage."
+      },
+      {
+        "step": 3,
+        "reasoning": "Calling website-content-crawler against brightdata.com/use-cases to inventory their landing pages. Also pulling Firecrawl's blog index to see how 'AI-first' positioning is structured.",
+        "toolCalled": "call-actor",
+        "toolResult": "Bright Data publishes 14 use-case landing pages with FAQPage schema. Firecrawl has 7 blog posts framed around 'LLM scraping' and an llms.txt. Hypothesis confirmed: Bright Data wins via dedicated content artifacts; Firecrawl wins via AI-narrative."
+      },
+      {
+        "step": 4,
+        "reasoning": "Sufficient evidence collected. Apify's strategy should be: (a) ship comparison + alternatives content to neutralize Bright Data on use-case prompts, (b) double down on the AI/agent narrative where Apify already wins 100% — both via tier-1 PR and AI-podcast sponsorships. Generating prioritized plan with concrete artifacts (comparison pages, llms.txt, schema rollout, podcast sponsorships)."
+      }
+    ]
+  }
+}

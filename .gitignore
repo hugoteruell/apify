@@ -1,0 +1,39 @@
+# Node
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+
+# Apify Actor runtime
+storage/
+apify_storage/
+crawlee_storage/
+
+# Cached analysis results — keep mocks only
+data/*.json
+!data/mock-*.json
+!data/.gitkeep
+
+# Next.js build
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+
+# One-off scripts left over from debugging
+run-e2e.mts
+test-*.mts
+v.mts
